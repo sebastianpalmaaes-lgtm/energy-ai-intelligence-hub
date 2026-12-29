@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-28T18:20:29-03:00",
+  "updated_at": "2026-12-29T15:29:33-03:00",
   "timezone": "America/Santiago",
   "method": "Titulares y extractos de Google News RSS; sin resumen generado por IA; sin verificación manual del artículo completo",
   "requested_total": 15,
   "actual_total": 15,
   "counts": {
     "chile": {
-      "found": 44,
+      "found": 52,
       "selected": 4,
       "target": 4
     },
     "global": {
-      "found": 38,
+      "found": 44,
       "selected": 4,
       "target": 4
     },
@@ -21,7 +21,7 @@
       "target": 5
     },
     "geopolitica": {
-      "found": 7,
+      "found": 13,
       "selected": 2,
       "target": 2
     }
@@ -42,27 +42,27 @@
       "score": 4
     },
     {
-      "id": "d9eef3a85f8082a9",
+      "id": "a0379ce70ee071f3",
       "category": "chile",
       "category_label": "Energía Chile",
-      "title": "Volvo y Nikola: Economía 360° que integra movilidad y energía en Auto eléctrico + paneles solares",
-      "source": "PressLatam",
-      "published_at": "2026-12-28T19:44:05+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUx4WmxpVmh5M2VIRTdsZ0drM0dld1M2cE1IRTY4aWhGdU5fUG9Nazg2NjJSaFFWbXNIZFJBQ2xrekRnb05zSmc5clJVMzhuYVR0S09XOWRldXJwa1BOcGJ0bVVhTThSYUdTVjhqekxYRS1JUnNJazRhMjNGNy1ZQnpBOXJEMGpwaGRjQi0zS0w3WkhXcUM1Rkp6ZkZtakhJdHdMcXNlZGUybDNmVXVrOVpac05sZkVYR2FKNEpxdVh5d9IBwgFBVV95cUxOcUx4WmxpVmh5M2VIRTdsZ0drM0dld1M2cE1IRTY4aWhGdU5fUG9Nazg2NjJSaFFWbXNIZFJBQ2xrekRnb05zSmc5clJVMzhuYVR0S09XOWRldXJwa1BOcGJ0bVVhTThSYUdTVjhqekxYRS1JUnNJazRhMjNGNy1ZQnpBOXJEMGpwaGRjQi0zS0w3WkhXcUM1Rkp6ZkZtakhJdHdMcXNlZGUybDNmVXVrOVpac05sZkVYR2FKNEpxdVh5dw?oc=5",
+      "title": "Del boom solar directo al reciclaje: Revfot prepara a Chile para la nueva generación de paneles fuera de uso",
+      "source": "La Tercera",
+      "published_at": "2026-12-29T15:27:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdWhDSEdTOGdwY2k2b3lVcnpNTUswX2tad1NTTGt4bGhzUklqN3d6cm9EUk5UaWRyZFdFNFNhVldGbTdRd3kxNFgzSGRJVGN1QzVDZ2NtTngyZGtrTlNpNVhTVUhJUHFHV3B4NF9EdXk5YWRxdG1jSUxlQkF0OW5SS0pGWnMxVG1GbWU5d1BFVVhEQk5MTk5tTlpPNGVDU1d5Nmo1WDI2RkhtSFQ1MzltTVNfcHhic0FCc1NzZW5RN1Q1WnNBYWVveVZRSmdoWHJQeldiWm82VmhORF92eGYxcDNpOHhPcTlYckZRandJZ9IBkAJBVV95cUxNbFpvLWVlXzdnZE1ydnFncVBDQ1FZRWRTa3otNWVObTZ6UmdKVU9ia25OQXltMjhOWEZzLXh6M3hhVTVKN3VvdXJzcW91Z2xvcXF0RV9XekdYVk5KcXBhRGtlRlVTVUxaVlIxWkhTSE1EV2FncHlmVnk2Y3ZzT19fUnZaYTBzUkhtblBwV0lYYmVFbWN4Z2ZHa0ZRWGZVS2pnU3NrSEt6QnQwRURuSjFGNXlWVG8xdkRsUmxLLUJ1dVRFZlBUNFZUdVhIV0dQNzJJOVZiLW1VdDZMMGtGb3lFVFo3WEVHSEpCSVFSaWpaWnk2aTY1Q3BURnJwUUw3RTNPT09WYlpsVmFsNGgtSHFGMw?oc=5",
       "url_type": "Google News (enlace al artículo)",
-      "summary": "PressLatam",
+      "summary": "La Tercera",
       "impact": "Seguimiento sugerido: efecto sobre costos marginales, operación del SEN, inversión, regulación o almacenamiento. No se infiere un efecto causal sin contrastar el artículo.",
       "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
       "score": 3
     },
     {
-      "id": "e0336d2c2e9394f9",
+      "id": "40740c5b7070d5c4",
       "category": "chile",
       "category_label": "Energía Chile",
-      "title": "Aprueban en Chile el proyecto híbrido Llanura Solar de 1.151 MW, que combina eólica y 3.831 MWh de almacenamiento",
+      "title": "Los precios de los sistemas BESS bajarán; las previsiones de expansión reflejan los problemas de los inicios de la energía solar",
       "source": "pv magazine Latinoamérica",
-      "published_at": "2026-12-28T16:36:52+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdzE0R1hxREZjWjZ6Q2xzcnRiSWxLSW5xZXNnS1lIcXkzdnd6MlpVNHlFU3IteEF6dkVQMjRaU1BiYXhjMklDQ1Vrb0JySnJYZ1dhRFQ3MG9VV3prX0w0N0M4WWtCcU5KQUpHMXpPTHFBRm1tRXl4cjFzT0xjUXpYbU50X1Qzei1UMWhQc1Bjei1oVHZQZkRRQU9QWUVwOGVYbWNiLTFvYVFPY3M4TGlQY0tFZTk3RTl2ZTBELUNOS1d5M0d3ODRfRXhPREN1X0hod3ZScTBvdzEzVlg3SFVOTWxPZnR4Zm9TaV9vcmFoTQ?oc=5",
+      "published_at": "2026-12-29T15:16:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTzM2RmxHNmlvSDB1eUY0bzB2M1BGa0hhZmkxdWFPeEVpQnpiWmd1a0ZHdjdkRkpJMVlLcFdXQkNjRzJueTdLbkFFR3VXZFJ2RTZZalFhTjlkWVc2Q3RLbVJvMkdtMHRUY2dyQ3ZORWQxcGNnb0RmX2Y5NFFDOGU0b2k5RHJuWnd1c2dqbWVrTGxyX0lOR2dLcXBKREttUkpzTmI1dG9BQ1YwZUwtQ0xMVHp3a09RaUdtZzYyQ044SVJCTVo3Mk5hQjExZDlQckk1YkpvdG14YTBtTE1GaUp2MTZzczZpZ2hHT211TnZoUmRTUEFUSUpvanhGS0JBc2oyckhN?oc=5",
       "url_type": "Google News (enlace al artículo)",
       "summary": "pv magazine Latinoamérica",
       "impact": "Seguimiento sugerido: efecto sobre costos marginales, operación del SEN, inversión, regulación o almacenamiento. No se infiere un efecto causal sin contrastar el artículo.",
@@ -70,18 +70,46 @@
       "score": 3
     },
     {
-      "id": "0155581eae0e82a8",
+      "id": "9c45290d69c7df13",
       "category": "chile",
       "category_label": "Energía Chile",
-      "title": "Sungrow apunta a México como su próximo gran mercado tras concentrar el 90% de su facturación regional en Chile",
-      "source": "Energía Estratégica",
-      "published_at": "2026-12-28T12:16:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOFBWQTd3elpRbmlBMWdXQk44R0pTdGx2U29wb3FlQnRtdXFrT0szUEJ2QmZhcjNNay1oQnd2ZERUeGJvb3FZdU5qeHNnNFBzakZPQnVxb2JxdmR1WW5EXzZlSlJJYi1VTWNWRHVCUzJKUUsyaHJ0UDduR2cwRjZNOW13b2hsYWV0em5MMkdmTkFoZTZMdUQycmw0UGJMdVJ0MTlrNXh6MHBzSG9CMW90U0M1SWlkdXRnN0l2X0dEU3I0c1RvQUwxVFBPa2FWZFRmN2tFZE9Xb29VTzg2Rjdnd0p4dTA0Ym9IUnc?oc=5",
+      "title": "Chile alcanza 3.898 MW de almacenamiento energético y tiene otros 3.845 MW en construcción",
+      "source": "pv magazine Latinoamérica",
+      "published_at": "2026-12-29T15:03:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYkFVai1jUTltUHpyM1IzNVN3WTdBM3c0N0FRT2tjaFB2ejRJRmR2ellvak1uX2JPVEJnOWpzVUdaWlBPd205ekpLSEpQR2EzLVJpNlZvQ3hUWGowdHpQWnBfVnpDUDF2YTB6R1VvSS0zUHlwdldaaVZzRFJrOWRra0xNVmxpbzFyZ1RIY3prMHZpYlAwT2YtUUp5aGRsOUxRaXMwM282ZU9pcWZySFNxWTBmV2VtTlhZZjU0cktXM3NlZHVHUDJwUElIcm1udWpjclE?oc=5",
       "url_type": "Google News (enlace al artículo)",
-      "summary": "Energía Estratégica",
+      "summary": "pv magazine Latinoamérica",
       "impact": "Seguimiento sugerido: efecto sobre costos marginales, operación del SEN, inversión, regulación o almacenamiento. No se infiere un efecto causal sin contrastar el artículo.",
       "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
       "score": 3
+    },
+    {
+      "id": "a1436e01e1dda463",
+      "category": "global",
+      "category_label": "Energía internacional",
+      "title": "Poland renewables outlook 2027: solar and battery storage",
+      "source": "CEO Magazyn",
+      "published_at": "2026-12-29T15:40:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMDhoek5rTVd4NjgydHNZLXh2MEU0MDdTS21lOGcwSllsZl95QlgxU2VCTlZhNXl3R0hOSXFRNEhRS29BLVhMQlNUVnJfX2dhODZFRm9GRW1aNWZHQ3JhVHFpckQ1a1dPMF9SUDBSajJ3WHRJcEFJcVNBcS0wRG1DcUc0R1RBaG43?oc=5",
+      "url_type": "Google News (enlace al artículo)",
+      "summary": "CEO Magazyn",
+      "impact": "Seguimiento sugerido: escalabilidad tecnológica, CAPEX, redes, flexibilidad y posibles implicancias para Chile.",
+      "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
+      "score": 4
+    },
+    {
+      "id": "41e5f9057f0c344e",
+      "category": "global",
+      "category_label": "Energía internacional",
+      "title": "How Could New Federal Grid Rules Affect Zeo Energy's Solar and Storage Customers?",
+      "source": "Kalkine",
+      "published_at": "2026-12-29T10:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3pmakZrWEVRak05ZU9kWnV5ejYxZVMwMXlSQ1hwT0FZdlNiZnBPMzR1d2ZyMThSSWowNHRRY1UxeW1UOVcxeGRud2RPTDlVQmJIQ0JZMm1VbmtCVlJTMTJTMnpMNjFpQ0hnbUV0dVRCcWFhRDRCcDhIVzRKVlppRDZBeXRXdUk2RkdDLTVNUXdtS015cU9IdUF4eFdVeHNRUGo4Rkl2ZHFZUXduRWd3X0hsa3lISElt?oc=5",
+      "url_type": "Google News (enlace al artículo)",
+      "summary": "Kalkine",
+      "impact": "Seguimiento sugerido: escalabilidad tecnológica, CAPEX, redes, flexibilidad y posibles implicancias para Chile.",
+      "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
+      "score": 4
     },
     {
       "id": "3bd066ece5ecedc6",
@@ -98,46 +126,32 @@
       "score": 4
     },
     {
-      "id": "2d0f1580f28d5e18",
+      "id": "b46f6ec1a1584051",
       "category": "global",
       "category_label": "Energía internacional",
-      "title": "DEWA expands energy storage with 9,600 MWh battery project",
-      "source": "Technical Review Middle East",
-      "published_at": "2026-12-28T14:09:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzEwRjZsX0diR3VCY3ZKU2Fxbk1hUl9GZlZfVXFuTER1aVRacFJtZFJzRzJUWDI1SlFQaHZCVlVXVEJHd2JpUEEtOHhWUjJ0R0xJTGl4VnBIRkk5cWpNOXRoblhHWS14YmUycTJ0WGZzeEdZU1ZIMzktaFZTblFyQWNOZl9nVjJoMXNLRmZLOUxvRHp6WnlmTTlDOVdyZldkUUlscF9Odl9mZkFCS21xWlhFMG16Nm1RTEFfVkx3?oc=5",
+      "title": "Can solar panels lower your nighttime electricity costs without a battery?",
+      "source": "The Cool Down",
+      "published_at": "2026-12-29T14:21:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbHBaSk9pTkF1Q0RIc0JmbmMyV2o4UUd2V1U4Y2dfWVpaME9nUGNEZXNyeUtlSWU4VElvVVNTeW5ULVkydTBJb3gycGNLeDhSX0FDVlF1VF92ZDlZYTcyUm96S2EzUTU1UXBGS1ZESkZGRnFTWVFhTDR0ZXA5RVhoOXR2TXpmOHpfM3JSaW14aw?oc=5",
       "url_type": "Google News (enlace al artículo)",
-      "summary": "Technical Review Middle East",
+      "summary": "The Cool Down",
       "impact": "Seguimiento sugerido: escalabilidad tecnológica, CAPEX, redes, flexibilidad y posibles implicancias para Chile.",
       "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
       "score": 3
     },
     {
-      "id": "cb384d0b60b03caa",
-      "category": "global",
-      "category_label": "Energía internacional",
-      "title": "Cell Case Steel Housing Market Demand to Accelerate by 2035 as Grid Storage and Renewable Integration Expand",
-      "source": "IndexBox",
-      "published_at": "2026-12-28T12:16:22+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYm1pNzdXMjFzNGdIVThScXVvaTgyZlJuNWROakhHcUE0Mjk1NjVMU2dUX3BrSjhsNzQ2WnJpNWVhQmNYUTZiaVpKaW1JZVEwbHRIbmJIQ1ZEWDQ0b3pHNE9vX1h1TFlwN01hY2lZWjd1Vk92b0RaMDBMaVhUQnRSbThNT2ZESEY2a2h1Vk44SkRQSjBibXc4NlpfS3ctNE5JTEl3d1N6LVVnQU1ZdEJGd2RiMFN2eThuclhSTDRaM2dHZVhJbkxLa1ZvTElKS0EyRWwwag?oc=5",
+      "id": "03274ef82fc4b51a",
+      "category": "ia",
+      "category_label": "Inteligencia artificial",
+      "title": "New Artificial Intelligence Models: AI Agent Capabilities in 2026",
+      "source": "Коментарі",
+      "published_at": "2026-12-28T20:27:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSEdZaFhXQlE2ck1ic296M3pvSjk1RGNxMF81TEItYlRjWWxraVBFQzE0OGNxSnd0MVJEUUNFdUp3TWIyZ1A5VWRSVWpJYUQwTEhUWnhtX01xLWZJRHZQZ2dVTnZ0dGxPNWd4YTBoalNMdVZ6eURyRmo5YW4tM3dFd0RmX2JCejBtWmljLWhsdFJaS1pCZ3lPU2VJVnRORnFkNldwSHJYUVZSdjU3eXdoN3V5VDJEOWRmUlpJWEZMQlhVcHRTMUE?oc=5",
       "url_type": "Google News (enlace al artículo)",
-      "summary": "IndexBox",
-      "impact": "Seguimiento sugerido: escalabilidad tecnológica, CAPEX, redes, flexibilidad y posibles implicancias para Chile.",
+      "summary": "Коментарі",
+      "impact": "Seguimiento sugerido: capacidades técnicas, automatización, costos computacionales, consumo eléctrico y aplicaciones al sector energético.",
       "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
-      "score": 3
-    },
-    {
-      "id": "acde95e2876e2d1a",
-      "category": "global",
-      "category_label": "Energía internacional",
-      "title": "SunPower - Solar installation and storage",
-      "source": "yespress.io",
-      "published_at": "2026-12-28T11:16:33+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBFOGw0MU8xQ3Vub1NncjB6MEZtSmd5aG1IZFlJbGlOdkh0NVlzUTZLQ1F3VE1VVHZIRk51dHAycmZ2UQ?oc=5",
-      "url_type": "Google News (enlace al artículo)",
-      "summary": "yespress.io",
-      "impact": "Seguimiento sugerido: escalabilidad tecnológica, CAPEX, redes, flexibilidad y posibles implicancias para Chile.",
-      "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
-      "score": 3
+      "score": 4
     },
     {
       "id": "93b7e94c6f34278b",
@@ -154,6 +168,20 @@
       "score": 4
     },
     {
+      "id": "c926ee3ca3976f3e",
+      "category": "ia",
+      "category_label": "Inteligencia artificial",
+      "title": "Google AI Catches Up With OpenAI and Anthropic Again: Can It Regain Wall Street’s Favor in 2027?",
+      "source": "TradingKey",
+      "published_at": "2026-12-29T07:26:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbDVPV3d2TkktamY5QTNWdEw3Qk4tY3o5OXlXc05NdTI3Rl90Q2RiMTFaM280NWJKWDlaMlcwUlRCazNmLUhfUGtEMWJ4TkVfbjh0YjktTE9pUUQ5WUp1LWhGNUNReXhSV3pTLTY5Rkx4UW1wV09wVmlDN2dXYnM2Z1R0aXc4N3NPSjVjRVkwRFRNbE9ocjRrSGw0NndEVS1nekY1alEzNjRrdUpJZzBFUW0wVjdFcXBxd01QNjdRZEVKQQ?oc=5",
+      "url_type": "Google News (enlace al artículo)",
+      "summary": "TradingKey",
+      "impact": "Seguimiento sugerido: capacidades técnicas, automatización, costos computacionales, consumo eléctrico y aplicaciones al sector energético.",
+      "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
+      "score": 3
+    },
+    {
       "id": "806c02dcfeeedbcd",
       "category": "ia",
       "category_label": "Inteligencia artificial",
@@ -168,43 +196,15 @@
       "score": 3
     },
     {
-      "id": "89bee4ba2bb3bf67",
+      "id": "3ab21b002b90bedf",
       "category": "ia",
       "category_label": "Inteligencia artificial",
-      "title": "LS ELECTRIC Hits $500 Million Cumulative with Bloom Energy, Cementing AI Data Center Power Distribution Alliance",
-      "source": "finance.biggo.com",
-      "published_at": "2026-12-28T18:15:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkek9XWEdVT3Z4b2haNjdxZEs5T3hoQ3BaZ0tlRjJkRG1ON0lTZEEycmlpaDZZOWVvN2xoV2pjS1ZISGMyMG9heEt6YXJwcjVxeG1mWjJybXZ2X0tWdlRscW1zRm03SEpwbjduZ3NIeVVkOFd4Qmc?oc=5",
+      "title": "OpenAI Researcher Allegedly Told He Would Not Be Promoted After Flagging AI Safety Concerns",
+      "source": "International Business Times UK",
+      "published_at": "2026-12-29T17:30:54+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa0ZqOWhZMy15SmdsQWo4TXQ4NnJtX2hoOTJCSFVadEtGVTZKQVhRMExaWmNmUEIyMTk2ZHF1Nlk4TkVrcTVMbXNzOW5GUmVHeFFhSlpwZ0xxZlhIN0tSTWtWZGVraS1PQzFQSDVOVF8xZHFtNVlpNVNoOTh0VExkOC1mSGVObmc?oc=5",
       "url_type": "Google News (enlace al artículo)",
-      "summary": "finance.biggo.com",
-      "impact": "Seguimiento sugerido: capacidades técnicas, automatización, costos computacionales, consumo eléctrico y aplicaciones al sector energético.",
-      "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
-      "score": 2
-    },
-    {
-      "id": "4af220024360adb5",
-      "category": "ia",
-      "category_label": "Inteligencia artificial",
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "source": "The Hacker News",
-      "published_at": "2026-12-28T15:47:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NdkIzOTZtZVNKNDNGZHlUN0tUVUFtRHRwaWRrOWU2eHEzeGY4NmNYSUkxMHZocHVsMWxJZEsyWS1ZNEVHN0JaMklwSFg5WUVYYXNYV3gzSVdxcHBZSkVfVTNtVEVudEs1MS02UmpUb3djdUlRdE9iX2pDcE01QQ?oc=5",
-      "url_type": "Google News (enlace al artículo)",
-      "summary": "The Hacker News",
-      "impact": "Seguimiento sugerido: capacidades técnicas, automatización, costos computacionales, consumo eléctrico y aplicaciones al sector energético.",
-      "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
-      "score": 2
-    },
-    {
-      "id": "99f13dc543b30295",
-      "category": "ia",
-      "category_label": "Inteligencia artificial",
-      "title": "Microsoft reveals AI agents wrote most of the Windows 11 Photos Gallery",
-      "source": "Pasquale Pillitteri",
-      "published_at": "2026-12-28T11:38:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzA1QllvbVNfRVR3MWJXU1JUcTAxcUl5UlpMLXRtbEFuSzJsTWpERS02RjhMY1dpTEpmeUVsUkVTVGtud1FraV9lWUdrU2JyNDlRem5uRHBsOVczWlFqOGdtOUQ5eXRlSkZNc0hQa2pNejA5c01jWFBkZnJmbFo2aC1sZEZlejMtcTJxNUNrQ2Q5ZHhqTWZxdUpTY09PZnoweGw1cUln?oc=5",
-      "url_type": "Google News (enlace al artículo)",
-      "summary": "Pasquale Pillitteri",
+      "summary": "International Business Times UK",
       "impact": "Seguimiento sugerido: capacidades técnicas, automatización, costos computacionales, consumo eléctrico y aplicaciones al sector energético.",
       "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
       "score": 2
@@ -224,18 +224,18 @@
       "score": 3
     },
     {
-      "id": "3f3bd4e105704894",
+      "id": "b3753e90263d1a0e",
       "category": "geopolitica",
       "category_label": "Geopolítica",
-      "title": "India's oil & gas sector in 2027: The big risks that haven't gone away",
-      "source": "The Economic Times",
-      "published_at": "2026-12-27T06:36:56+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV3hCWHUxRUdvMHJOYUV6cngwWWVSY0J5ZkE4WUNNalpteWF2SnhHeE5hY1doZjNaSW51Mzd2Z3RmWmIxUzdkWTMzanlsZ3p3OVBmZzBCUWRWU3ZvTUliaGY5VzZndlpWb1ZZSGNFTDZmbFc3Rnl4eW1MeUxnanRyX2xSeEVvcW1KckxyWXdJSjdEUzZaWnc3ZWswazlkanZWOVNFY0RldnI1Q293T1Fia1dGbU8wQ3FUdTVJTFpEYzJFeGxHQ2dVRTFxT2p6aWM0b3l5WGpIcHNrU0FiSW4xNlhDSFB3Z19OUHZwejlCdFVnWFNha1HSAfsBQVVfeXFMUEdLZm9OeDA0cFV5WUJjVWUwUkZfREdGVVloVGFDXzhzd1ZaNTYtZFQ4UXpldmhWYVY5X2YteXpMdF9lZF9VbmdhZW1PcHZtWWM4TEhOYlB2cUY2RjI2OWxoaTB4eFRzU1ZLMC1MRGVrTXJzX1BTZXZGUXJzYlQ5QlVqWGRkWkJCaFBKQV9kMkh1TWFCcEotZExaZjNHX013ai1fWU81d2FQYm91SHY3bnpXUXJsOENWUWhRT2lvVVBtVzJNdndVbW5yNUd4MTJSa1VnR2N2STU5ZjcxdWhxZGRXaU9aZGtPTi0yWnEtWmhnby1RWC1KN29pbXc?oc=5",
+      "title": "Oil & gas sector to focus on energy security, diversifying supply in 2027",
+      "source": "MillenniumPost",
+      "published_at": "2026-12-27T18:54:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaWsyNDNydHVwcmdWWnVTNTd6aVZMSGpJMkVpSVY4NzVJT3pMQ3dFdXlEV2psQ0ZqWXZ6dERWcmh6RzB5QUc3RlNHb0ZTYVdsMnJEbUZndU1fdFctSV80S1ZNQzJObklFN3VncjFHYWtWR3Z4U043cE15amVlT2J5RWktX1lvY0NQbDlhODdsQUU5b3hXVjZyMmY3X3FOcGN4RWNwM0g3MEhmblRBWFp3NXZFc2l6TkHSAbwBQVVfeXFMTmx5SkttTnBDOE02RWxGS2FPQXdqaTN4RGt4NjFyTk9BdUtHVFhvMnJzOE1mUnMtd1U4NVBubUlGSUNtMTEzMVlFYTNiYWFaRnNrMXg0Q2xQVlVNam5IbVQ4VTFpUjZQdEFacl9PQzZ3eGZhVWhKQlpoV29vZ2g5NFo3cFV4WG9IaEdiVF9xOWxiTFZKTDltNXkzVnYyaXRFLXlwTVpQNUR4OWFrbERseFBaekpyMWs2WTBtcDA?oc=5",
       "url_type": "Google News (enlace al artículo)",
-      "summary": "The Economic Times",
+      "summary": "MillenniumPost",
       "impact": "Seguimiento sugerido: cadenas de suministro, mercados de combustibles, inversión y seguridad energética.",
       "analysis_type": "Pistas técnicas para investigar, no conclusiones verificadas",
-      "score": 2
+      "score": 3
     }
   ]
 }
